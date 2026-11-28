@@ -408808,6 +408808,7 @@ beta-cyanoethyl phosphoramidite
 Beta-cyano L-Alanine
 beta-cyano-l-alanine
 beta-d-allopyranose
+beta-damascenone
 beta-D-apiofuranose
 beta-d-fructofuranose
 beta‐D‐fructofuranose
@@ -408985,6 +408986,7 @@ beta-hydroxyvalerate
 beta-hydroxyvaleric acid
 Beta-hydroxy-β-methylbutyrate
 Beta-hydroxy-β-methylglutaric acid
+beta-ionone
 beta-keto-3,4-methylenedioxy-N-ethylamphetamine
 beta-ketoadipate
 beta-ketoadipic acid
@@ -516872,6 +516874,9 @@ lignoceryl-CoA
 lignoceryl oleate
 lignoceryl palmitate
 lignoceryl stearate
+limonene
+limonene hydroperoxide
+limonene oxide
 linalool
 linalool acetate
 Linalool butyrate
@@ -640715,6 +640720,7 @@ R-leucic acid
 R-l-guluronate
 R-l-guluronic acid
 r-L-histidine-D-alanine
+(R)-limonene
 (r)-linalool
 R-linalool
 (R)-linalyl acetate
